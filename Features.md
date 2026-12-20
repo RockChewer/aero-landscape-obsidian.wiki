@@ -81,6 +81,11 @@ With the [Style Settings](https://github.com/mgmeyers/obsidian-style-settings) p
 - turn off the file-type icons (every file shows the plain page icon)
 - turn off the glossy sidebar and ribbon icons (Obsidian's own line icons come back)
 - turn off the code-block window (plain rounded boxes)
+- turn off the glossy callout icons (Obsidian's own line icons in each callout's colour)
+- turn off the bubbles (the sky and meadow stay)
+- plain background (a flat colour behind the glass in place of the landscape)
+- turn off animations (windows, menus, the search bar and notices appear at once)
+- blue tab bar (the tab bar stays blue glass all the way across, without the green fade)
 - choose image frames: glass frame with a soft glow, thin rounded edge, or no frame
 
 Without the plugin everything stays on.

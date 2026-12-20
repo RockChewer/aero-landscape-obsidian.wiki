@@ -1,5 +1,18 @@
 Newest first. Each version's files are on the [releases page](https://github.com/RockChewer/aero-landscape-obsidian/releases).
 
+## 1.0.1
+
+**Added**
+- Opening animations: windows, the Ctrl+F search bar, the command palette and quick switcher, menus and suggestion lists, page previews, tooltips and notices fade or slide in over a quarter of a second (desktop only). Closing stays instant, and they are off when your system asks for reduced motion
+- New Style Settings switches: turn off the glossy callout icons, turn off the bubbles, plain background, turn off animations, and blue tab bar (the tab bar stays blue glass all the way across, without the green fade)
+
+**Fixed**
+- The close button in Settings no longer touches the scrollbar
+- The close button no longer covers the Restore button in File Recovery or the Review Mode menu in Spaced Repetition review
+- Bold text in a selected Templater suggestion is easy to read in dark mode
+- On iPad, the note buttons in the top corner no longer show as a square box
+- Keyboard focus rings in Settings and on buttons and menus are blue and easy to see in dark mode
+
 ## 1.0.0
 
 First release. A glossy glass theme with blue sky above and green land below.
