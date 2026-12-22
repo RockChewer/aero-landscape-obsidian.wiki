@@ -1,5 +1,14 @@
 Newest first. Each version's files are on the [releases page](https://github.com/RockChewer/aero-landscape-obsidian/releases).
 
+## 1.0.2
+
+**Fixed**
+- Bases: the light and dark row stripes no longer swap while you scroll a long table
+- Alias and list properties: the pills have proper room on both sides, like tags
+- Settings: no more empty box at the bottom of the sidebar when no community plugins are on
+- Sliders in dark mode: the track is easy to see and has its green fill
+- Graph view: the lines between notes are soft blue instead of grey
+
 ## 1.0.1
 
 **Added**
